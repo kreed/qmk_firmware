@@ -42,7 +42,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #endif
 
 //Default Global Current Register value (Default brightness 0 - 255)
-#define ISSI3733_GCR_DEFAULT LED_GCR_MAX
+#define ISSI3733_GCR_DEFAULT 5
 
 //Automatic power rollback and recovery
 #define V5_HIGH                     2540        //5V high level (After low power detect, point at which LEDs are allowed to use more power )
@@ -182,7 +182,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
  { .id = 119, .x = 13.535, .y = -3.245, .adr = { .drv = 1, .cs = 10, .swr = 5, .swg = 4, .swb = 6 }, .scan = 254 }, \
 };
 
-#define USB_LED_INDICATOR_ENABLE    //Comment out to disable indicator functionality
+//#define USB_LED_INDICATOR_ENABLE    //Comment out to disable indicator functionality
 #ifdef USB_LED_INDICATOR_ENABLE     //Scan codes refer to actual key matrix codes, not KC_* (255 to disable)
     #define USB_LED_NUM_LOCK_SCANCODE       255
     #define USB_LED_CAPS_LOCK_SCANCODE      24
